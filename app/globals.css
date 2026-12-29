@@ -34,10 +34,19 @@ a,button,input,textarea,[tabindex]{-webkit-tap-highlight-color:transparent;touch
 .lock-time{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 11.5dvh);text-align:center;color:#fff;font-weight:800;letter-spacing:-.055em;line-height:1;font-size:min(37vw,42dvh)}
 /* The head always reaches the lower part of the clock, whatever the phone's height. The top 21.5% of the picture is empty. */
 .lock-me{position:absolute;left:50%;bottom:0;transform:translateX(-49%);height:calc((88.5dvh - env(safe-area-inset-top) - .6*min(37vw,42dvh))/.785);width:auto;max-width:none;pointer-events:none}
-.lock-name{display:none}
+/* status bar and notifications */
+.home-bar{width:min(38vw,180px);height:5px;border-radius:3px;background:var(--ink);margin-top:-2px}.lock[data-side=leader] .home-bar{background:var(--pine)}
+.lock-bar{position:absolute;z-index:2;left:0;right:0;top:calc(env(safe-area-inset-top) + 14px);display:flex;justify-content:space-between;padding:0 22px;font-size:15px;font-weight:680}.lock-bar span{display:flex;align-items:center;gap:7px}
+.notes{width:min(100vw - 24px,430px);display:grid;gap:8px;margin-bottom:10px}
+.note{display:flex;align-items:center;gap:13px;min-height:62px;padding:10px 15px;border-radius:23px;color:#fff;background:#15233fa8;backdrop-filter:blur(22px) saturate(1.6);box-shadow:inset 0 0 0 .75px #ffffff4d,0 8px 24px #15233f29;font-size:14px;line-height:1.32;--s:42px;animation:note .6s var(--spring) backwards;transition:background-color .7s var(--ease),transform .3s var(--ease)}.note:active{transform:scale(.97)}
+.lock[data-side=leader] .note{background:#1d3326a8}.note b{display:block;font-size:15.5px;font-weight:680}.note i{font-style:normal}.note img{border-radius:50%;flex:none;background:var(--sky)}.note .icon{box-shadow:none}.note .icon img{border-radius:0;background:none}
+.note.new{animation-duration:.75s}@keyframes note{from{opacity:0;transform:translateY(22px) scale(.94)}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-height:780px) and (max-width:899px){.notes[data-mail] .count,.note i{display:none}}
+@media(max-height:620px) and (max-width:899px){.note{min-height:56px;padding:7px 14px;--s:38px}.notes[data-mail] .note:not(.new){display:none}}
 /* Tablets held upright: clock a little lower, portrait a little smaller, so it stays sharp */
-@media(min-width:600px) and (min-aspect-ratio:11/20) and (max-aspect-ratio:1/1){.lock .lock-name{display:none}.lock .lock-date{top:14dvh}.lock .lock-time{top:17.5dvh;font-size:min(33vw,24dvh)}.lock .lock-me{height:calc((82.5dvh - .6*min(33vw,24dvh))/.785)}}
-.lock-foot{position:absolute;left:0;right:0;bottom:calc(var(--bottom) + 14px);display:flex;flex-direction:column;align-items:center;gap:6px}
+@media(min-width:600px) and (min-aspect-ratio:11/20) and (max-aspect-ratio:1/1){.lock .lock-date{top:14dvh}.lock .lock-time{top:17.5dvh;font-size:min(33vw,24dvh)}.lock .lock-me{height:calc((82.5dvh - .6*min(33vw,24dvh))/.785)}}
+.lock-foot{position:absolute;left:0;right:0;bottom:max(12px,calc(env(safe-area-inset-bottom) - 14px));display:flex;flex-direction:column;align-items:center;gap:6px}
 .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;width:290px;padding:6px;border-radius:99px;background:#f1efeacc;backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 6px 22px #15233f1f}
 .seg i{position:absolute;top:6px;bottom:6px;left:6px;width:calc(50% - 6px);border-radius:99px;background:#fff;box-shadow:0 2px 8px #15233f26;transition:transform .5s var(--ease)}
 .lock[data-side=leader] .seg i{transform:translateX(100%)}
@@ -90,8 +99,7 @@ a,button,input,textarea,[tabindex]{-webkit-tap-highlight-color:transparent;touch
 @media(min-width:900px){
 .on-phone{display:none}.on-mac{display:inline}
 .lock-date{top:6.5dvh}.lock-time{top:8.5dvh;font-size:min(27vw,46dvh)}.lock-me{height:76dvh}
-.lock-name{display:block;position:absolute;left:4.5vw;bottom:17dvh}.lock-name h1{font-size:46px;font-weight:800;letter-spacing:-.04em}.lock-name h1 span{display:block}.lock-name p{font-size:19px;margin-top:14px;max-width:9em;line-height:1.4;font-weight:500}
-.lock-foot{bottom:4.4dvh}.seg{width:330px}.seg button{height:52px;font-size:19px}
+.lock-foot{bottom:max(12px,2.4dvh)}.home-bar{margin-top:8px}.seg{width:330px}.seg button{height:52px;font-size:19px}
 .lock-open{position:fixed;right:4.5vw;bottom:17dvh;background:#fff;color:inherit;border-radius:99px;padding:18px 26px;font-size:17px;animation:none;box-shadow:0 6px 20px #15233f1a;transition:transform .3s var(--ease)}.lock-open:hover{transform:scale(1.04)}
 .screen{--bar:46px;padding-bottom:108px}
 .bar{padding:9px 20px;font-size:14px;font-weight:560}.bar a{padding:4px 0}.bar .bar-pi{min-height:28px;padding:0 4px 0 0}.bar-side{display:block;font-weight:720}.bar nav{display:flex;gap:20px}.bar-date{display:block}
@@ -110,6 +118,8 @@ a,button,input,textarea,[tabindex]{-webkit-tap-highlight-color:transparent;touch
 .tools>div{grid-template-columns:5fr 4fr;gap:14px}
 }
 @media(prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+@media(min-width:900px) and (min-aspect-ratio:1/1){.lock-bar{padding:0 38px}.notes{position:fixed;left:4vw;bottom:13dvh;width:min(370px,27vw);margin:0}.note:hover{transform:translateY(-2px)}}
 
 /* app page */
 .detail{min-height:100dvh;background:var(--page);color:var(--on);padding:0 0 calc(var(--bottom) + 16px);display:flex;flex-direction:column}
