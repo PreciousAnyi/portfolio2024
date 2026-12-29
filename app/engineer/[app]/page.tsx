@@ -25,7 +25,11 @@ export default async function AppPage({ params }: Props) {
   const page = a.page, ink = textOn(page, a.text)
   // The kind of app sits with the other facts, joined to any type already written there
   const own = a.facts.find((f) => f.label === 'Type')
-  const facts = [...a.facts.filter((f) => f !== own), { label: 'Type', value: own?.value ? `${own.value} · ${a.type}` : a.type }]
+  // The tools show as tags under the pictures instead
+  const built = a.facts.find((f) => f.label === 'Built with')
+  const stack = built?.value.split(',').map((x) => x.trim()).filter(Boolean) ?? []
+  const did = a.did.filter(Boolean)
+  const facts = [...a.facts.filter((f) => f !== own && f !== built && f.value), { label: 'Type', value: own?.value ? `${own.value} · ${a.type}` : a.type }]
   const next = apps[(i + 1) % apps.length]
   const live = a.links[0]?.url
   return (
@@ -42,6 +46,11 @@ export default async function AppPage({ params }: Props) {
           <dl>{facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
         </div>
         {a.slides.length > 0 ? <Slides slides={a.slides} name={a.name} /> : <p className="no-shots">Pictures are coming soon.</p>}
+        {a.slides.length > 0 && a.shotsNote && <p className="shots-note">{a.shotsNote}</p>}
+        {(did.length > 0 || stack.length > 0) && <div className="work">
+          {did.length > 0 && <section><h2>What I did</h2><ul>{did.map((x) => <li key={x}>{x}</li>)}</ul></section>}
+          {stack.length > 0 && <section><h2>Built with</h2><ul className="tags">{stack.map((x) => <li key={x}>{x}</li>)}</ul></section>}
+        </div>}
       </main>
     </ViewTransition>
   )

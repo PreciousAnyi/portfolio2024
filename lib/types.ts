@@ -16,6 +16,8 @@ export const app = z.object({
   icon: src.optional(), iconColor: color, page: color, text: color.optional(),
   links: z.array(z.object({ label: text(30).min(1), url })).max(6),
   facts: z.array(pair).max(8), slides: z.array(slide).max(24), hidden: z.boolean(),
+  // Added later, so entries saved before then still open
+  did: z.array(text(300)).max(12).default([]), shotsNote: text(160).default(''),
 })
 export const chapter = z.object({ id, title: text(60), text: text(12000), note: text(140), photos: z.array(photo).max(12) })
 export const badge = z.object({
