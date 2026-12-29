@@ -75,7 +75,7 @@
      "poster": "/shots/pika-7.webp"
     }
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "areagists",
@@ -480,13 +480,13 @@
   {
    "id": "futo",
    "org": "FUTO",
-   "role": "Campus role to add",
+   "role": "Information Technology student",
    "dates": "2016 to 2023",
    "color": "#a87c2c",
    "facts": [
     {
-     "label": "Role",
-     "value": "Your role"
+     "label": "Degree",
+     "value": "B.Tech"
     },
     {
      "label": "When",
@@ -498,45 +498,18 @@
     }
    ],
    "photo": "/precious.webp",
-   "hidden": true,
+   "hidden": false,
    "chapters": [
     {
      "id": "c1",
-     "title": "How it started",
-     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
-     "note": "“Are you sure about this?”",
-     "photos": []
-    },
-    {
-     "id": "c2",
-     "title": "Building the team",
-     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
-     "note": "Chairs, tickets, speakers, sound.",
-     "photos": []
-    },
-    {
-     "id": "c3",
-     "title": "The day itself",
-     "text": "What it felt like when the lights went up.",
+     "title": "Owerri",
+     "text": "I studied Information Technology at the Federal University of Technology, Owerri, from 2016 to 2023.\n\nI left with a B.Tech.",
      "note": "",
      "photos": []
     }
    ],
-   "learnt": [
-    {
-     "title": "People first",
-     "text": "Lead people, and the tasks follow."
-    },
-    {
-     "title": "Ask early",
-     "text": "Say what you need before it is urgent."
-    },
-    {
-     "title": "Finish well",
-     "text": "Thank everyone by name."
-    }
-   ],
-   "again": "If I did it again, I would start with the people and not the plan.",
+   "learnt": [],
+   "again": "",
    "album": []
   },
   {
@@ -560,45 +533,25 @@
     }
    ],
    "photo": "/precious.webp",
-   "hidden": true,
+   "hidden": false,
    "chapters": [
     {
      "id": "c1",
-     "title": "How it started",
-     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
-     "note": "“Are you sure about this?”",
+     "title": "Two years of training",
+     "text": "I joined ALX Africa as a software engineer trainee in January 2023 and stayed until January 2025.",
+     "note": "",
      "photos": []
     },
     {
      "id": "c2",
-     "title": "Building the team",
-     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
-     "note": "Chairs, tickets, speakers, sound.",
-     "photos": []
-    },
-    {
-     "id": "c3",
-     "title": "The day itself",
-     "text": "What it felt like when the lights went up.",
-     "note": "",
+     "title": "Building RedCard",
+     "text": "RedCard is an API for tracking exam offenses. Students, invigilators and administrators each sign in with their own level of access.\n\nI designed the points system behind it, built the secure endpoints and documented everything so others could connect to it.",
+     "note": "Points for every offense.",
      "photos": []
     }
    ],
-   "learnt": [
-    {
-     "title": "People first",
-     "text": "Lead people, and the tasks follow."
-    },
-    {
-     "title": "Ask early",
-     "text": "Say what you need before it is urgent."
-    },
-    {
-     "title": "Finish well",
-     "text": "Thank everyone by name."
-    }
-   ],
-   "again": "If I did it again, I would start with the people and not the plan.",
+   "learnt": [],
+   "again": "",
    "album": []
   },
   {
@@ -622,45 +575,25 @@
     }
    ],
    "photo": "/precious.webp",
-   "hidden": true,
+   "hidden": false,
    "chapters": [
     {
      "id": "c1",
-     "title": "How it started",
-     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
-     "note": "“Are you sure about this?”",
+     "title": "The fellowship",
+     "text": "I was a full-time software engineering fellow at Brave Redemptive Fellowship in Ogbomosho, from July 2024 to June 2025.",
+     "note": "",
      "photos": []
     },
     {
      "id": "c2",
-     "title": "Building the team",
-     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
-     "note": "Chairs, tickets, speakers, sound.",
-     "photos": []
-    },
-    {
-     "id": "c3",
-     "title": "The day itself",
-     "text": "What it felt like when the lights went up.",
-     "note": "",
+     "title": "Building PrepAI",
+     "text": "PrepAI helps job seekers prepare for interviews by practising with AI.\n\nI built the interface from end to end in Next.js, set up the database and sign-in with Firebase, and added live voice so the practice feels like a real interview.",
+     "note": "Practice that talks back.",
      "photos": []
     }
    ],
-   "learnt": [
-    {
-     "title": "People first",
-     "text": "Lead people, and the tasks follow."
-    },
-    {
-     "title": "Ask early",
-     "text": "Say what you need before it is urgent."
-    },
-    {
-     "title": "Finish well",
-     "text": "Thank everyone by name."
-    }
-   ],
-   "again": "If I did it again, I would start with the people and not the plan.",
+   "learnt": [],
+   "again": "",
    "album": []
   },
   {
@@ -812,45 +745,32 @@
     }
    ],
    "photo": "/precious.webp",
-   "hidden": true,
+   "hidden": false,
    "chapters": [
     {
      "id": "c1",
-     "title": "How it started",
-     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
-     "note": "“Are you sure about this?”",
+     "title": "Joining Pika",
+     "text": "I joined Pika Insights as a frontend engineer in September 2025.\n\nPika is a bookkeeping app for retailers, with more than 10,000 downloads on Google Play.",
+     "note": "",
      "photos": []
     },
     {
      "id": "c2",
-     "title": "Building the team",
-     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
-     "note": "Chairs, tickets, speakers, sound.",
+     "title": "What I build",
+     "text": "I build features from end to end in React Native: bookkeeping records, inventory and business analytics, and features that use the phone’s camera.",
+     "note": "",
      "photos": []
     },
     {
      "id": "c3",
-     "title": "The day itself",
-     "text": "What it felt like when the lights went up.",
-     "note": "",
+     "title": "Shipping it",
+     "text": "I prepare and submit the releases through TestFlight and Google Play Console, and help keep the app stable for real users on real devices.",
+     "note": "Real users, real devices.",
      "photos": []
     }
    ],
-   "learnt": [
-    {
-     "title": "People first",
-     "text": "Lead people, and the tasks follow."
-    },
-    {
-     "title": "Ask early",
-     "text": "Say what you need before it is urgent."
-    },
-    {
-     "title": "Finish well",
-     "text": "Thank everyone by name."
-    }
-   ],
-   "again": "If I did it again, I would start with the people and not the plan.",
+   "learnt": [],
+   "again": "",
    "album": []
   }
  ],
