@@ -32,7 +32,8 @@ a,button,input,textarea,[tabindex]{-webkit-tap-highlight-color:transparent;touch
 .lock-sheet{position:absolute;inset:0;will-change:transform}
 .lock-date{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 8.5dvh);text-align:center;font-weight:620;font-size:clamp(18px,2.7dvh,27px)}
 .lock-time{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 11.5dvh);text-align:center;color:#fff;font-weight:800;letter-spacing:-.055em;line-height:1;font-size:min(37vw,42dvh)}
-.lock-me{position:absolute;left:50%;bottom:0;transform:translateX(-49%);height:min(66dvh,150vw);width:auto;max-width:none;pointer-events:none}
+/* The head always reaches the lower part of the clock, whatever the phone's height. The top 21.5% of the picture is empty. */
+.lock-me{position:absolute;left:50%;bottom:0;transform:translateX(-49%);height:calc((88.5dvh - env(safe-area-inset-top) - .6*min(37vw,42dvh))/.785);width:auto;max-width:none;pointer-events:none}
 .lock-name{display:none}
 .lock-foot{position:absolute;left:0;right:0;bottom:calc(var(--bottom) + 14px);display:flex;flex-direction:column;align-items:center;gap:6px}
 .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;width:290px;padding:6px;border-radius:99px;background:#f1efeacc;backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 6px 22px #15233f1f}

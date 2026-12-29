@@ -56,7 +56,7 @@ export function Lock({ name, roles }: { name: string; roles: string }) {
       <div className="lock-sheet" ref={sheet}>
         <p className="lock-date"><Clock show="long" /></p>
         <p className="lock-time" aria-hidden="true"><Clock /></p>
-        <Image className="lock-me" src="/precious.webp" alt={`Portrait of ${name}`} width={1200} height={1313} sizes="(max-width:760px) 150vw, 62vh" preload fetchPriority="high" draggable={false} />
+        <Image className="lock-me" src="/precious.webp" alt={`Portrait of ${name}`} width={1200} height={1313} sizes="(max-width:899px) 200vw, 70vh" preload fetchPriority="high" draggable={false} />
         <div className="lock-name"><h1>{name.split(' ').map((w) => <span key={w}>{w} </span>)}</h1><p>{roles}</p></div>
         <div className="lock-foot">
           <div className="seg" role="group" aria-label="Choose who you want to meet">
