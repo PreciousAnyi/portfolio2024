@@ -1,0 +1,964 @@
+{
+ "version": 1,
+ "profile": {
+  "name": "Precious Ifeanyi",
+  "fullName": "Precious Ifeanyi Anuforo",
+  "role": "Software engineer",
+  "line": "I learn by building.",
+  "journey": "Every badge is a room I was trusted in. Tap one to open its scrapbook.",
+  "github": "https://github.com/PreciousAnyi",
+  "linkedin": "https://www.linkedin.com/in/precious-ifeanyi-anuforo/",
+  "stat": {
+   "value": "10,000+",
+   "label": "downloads of Pika on Google Play",
+   "app": "pika"
+  }
+ },
+ "apps": [
+  {
+   "id": "pika",
+   "name": "Pika",
+   "type": "Mobile app",
+   "line": "Bookkeeping, inventory and sales for Nigerian retailers.",
+   "about": "I build Pika in React Native: sales records, stock, business analytics, camera features and the releases to TestFlight and Google Play.",
+   "icon": "/icons/pika.webp",
+   "iconColor": "#ffffff",
+   "page": "#0c3236",
+   "links": [
+    {
+     "label": "App Store",
+     "url": "https://apps.apple.com/ng/app/pika-app/id6514329483"
+    },
+    {
+     "label": "Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.pikabookkeeper.app"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Downloads",
+     "value": "10,000+ on Google Play"
+    },
+    {
+     "label": "My role",
+     "value": "Frontend Engineer"
+    },
+    {
+     "label": "Company",
+     "value": "Pika Insights"
+    },
+    {
+     "label": "Since",
+     "value": "September 2025"
+    }
+   ],
+   "slides": [
+    {
+     "poster": "/shots/pika-1.webp"
+    },
+    {
+     "poster": "/shots/pika-2.webp"
+    },
+    {
+     "poster": "/shots/pika-3.webp"
+    },
+    {
+     "poster": "/shots/pika-4.webp"
+    },
+    {
+     "poster": "/shots/pika-5.webp"
+    },
+    {
+     "poster": "/shots/pika-6.webp"
+    },
+    {
+     "poster": "/shots/pika-7.webp"
+    }
+   ],
+   "hidden": true
+  },
+  {
+   "id": "areagists",
+   "name": "AreaGists",
+   "type": "PWA",
+   "line": "A local social app for Nigerian towns. Join your area’s group and chat, without sharing exactly where you are.",
+   "about": "It runs in the browser and installs like an app, so nobody has to visit a store to join their area.",
+   "icon": "/icons/area.svg",
+   "iconColor": "#161d33",
+   "page": "#f6b52e",
+   "links": [
+    {
+     "label": "Open AreaGists",
+     "url": "https://areagists.com"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Launched",
+     "value": "December 2026"
+    },
+    {
+     "label": "My role",
+     "value": "Creator and engineer"
+    },
+    {
+     "label": "Works on",
+     "value": "Phone, tablet, laptop"
+    },
+    {
+     "label": "Built with",
+     "value": "Next.js, Supabase"
+    }
+   ],
+   "slides": [
+    {
+     "phone": "/shots/area-home.webp"
+    },
+    {
+     "phone": "/shots/area-join.webp"
+    },
+    {
+     "poster": "/shots/area-poster.webp"
+    },
+    {
+     "poster": "/shots/area-share.webp"
+    }
+   ],
+   "hidden": false
+  },
+  {
+   "id": "prepai",
+   "name": "PrepAI",
+   "type": "Web app",
+   "line": "Practise a real interview out loud with an AI interviewer, before the real one.",
+   "about": "I built the interface end to end in Next.js, with Firebase for accounts and data, Gemini to write the questions and VAPI for the live voice.",
+   "icon": "/icons/prep.svg",
+   "iconColor": "#7a63e8",
+   "page": "#e9e3ff",
+   "links": [
+    {
+     "label": "Open PrepAI",
+     "url": "https://prep-ai-nine.vercel.app"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Made at",
+     "value": "Brave Redemptive Fellowship"
+    },
+    {
+     "label": "My role",
+     "value": "Interface, data and sign-in"
+    },
+    {
+     "label": "Built with",
+     "value": "Next.js, Firebase, Gemini, VAPI"
+    }
+   ],
+   "slides": [
+    {
+     "wide": "/shots/prep-1.webp",
+     "phone": "/shots/prep-1p.webp"
+    }
+   ],
+   "hidden": false
+  },
+  {
+   "id": "genius-track",
+   "name": "Genius Track",
+   "type": "Web app",
+   "line": "A 49-week roadmap that takes an engineer from junior to senior, one day at a time.",
+   "about": "Daily quests, 222 drills, streaks and XP. It starts whenever you do and bends to your pace.",
+   "icon": "/icons/genius.svg",
+   "iconColor": "#0f3a38",
+   "page": "#c3f0df",
+   "links": [
+    {
+     "label": "Open Genius Track",
+     "url": "https://genius-track.vercel.app"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Built",
+     "value": "July 2026"
+    },
+    {
+     "label": "My role",
+     "value": "Design and code"
+    },
+    {
+     "label": "Built with",
+     "value": "Next.js, TypeScript, Tailwind, Zustand"
+    }
+   ],
+   "slides": [
+    {
+     "wide": "/shots/genius-1.webp",
+     "phone": "/shots/genius-1p.webp"
+    }
+   ],
+   "hidden": false
+  },
+  {
+   "id": "foodies",
+   "name": "Foodies",
+   "type": "Web app",
+   "line": "Recipes for you to cook. Search, filter by cuisine, then open one for the full recipe.",
+   "about": "",
+   "icon": "/icons/food.svg",
+   "iconColor": "#ffa62b",
+   "page": "#3b1d08",
+   "links": [
+    {
+     "label": "Open Foodies",
+     "url": "https://foodies-three-lime.vercel.app"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Built",
+     "value": "August 2025"
+    },
+    {
+     "label": "My role",
+     "value": "Design and code"
+    },
+    {
+     "label": "Type",
+     "value": "Personal project"
+    },
+    {
+     "label": "Built with",
+     "value": "Vue, Nuxt, Tailwind"
+    }
+   ],
+   "slides": [
+    {
+     "wide": "/shots/food-1.webp",
+     "phone": "/shots/food-1p.webp"
+    },
+    {
+     "wide": "/shots/food-2.webp",
+     "phone": "/shots/food-2p.webp"
+    },
+    {
+     "wide": "/shots/food-3.webp",
+     "phone": "/shots/food-3p.webp"
+    }
+   ],
+   "hidden": false
+  },
+  {
+   "id": "mywill",
+   "name": "MyWill",
+   "type": "PWA",
+   "line": "Keeps a private record of where your savings and assets are, so the people you choose can find them.",
+   "about": "It covers digital wallets, savings platforms and land. It is still in development, and it does not replace a legal will.",
+   "icon": "/icons/will.svg",
+   "iconColor": "#f4efe2",
+   "page": "#4a0f1c",
+   "links": [
+    {
+     "label": "See it so far",
+     "url": "https://my-will-app-9uln.vercel.app"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Status",
+     "value": "In development"
+    },
+    {
+     "label": "My role",
+     "value": "Creator and engineer"
+    },
+    {
+     "label": "Built with",
+     "value": "TypeScript, Vercel"
+    }
+   ],
+   "slides": [
+    {
+     "wide": "/shots/will-1.webp"
+    }
+   ],
+   "hidden": false
+  },
+  {
+   "id": "cohut",
+   "name": "Cohut",
+   "type": "Web app",
+   "line": "Launch your next cohort in 5 minutes.",
+   "about": "I designed and built the email templates for learners and creators, and the settings page creators use.",
+   "icon": "/icons/cohut.svg",
+   "iconColor": "#f0573f",
+   "page": "#ffe3dc",
+   "links": [],
+   "facts": [
+    {
+     "label": "Made at",
+     "value": "Brave Redemptive Fellowship"
+    },
+    {
+     "label": "My part",
+     "value": "Emails and creator settings"
+    },
+    {
+     "label": "Built with",
+     "value": "EJS"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "team-board",
+   "name": "Team Board",
+   "type": "Web app",
+   "line": "The team leaderboard for TEDxAdoEkiti 2.0.",
+   "about": "",
+   "icon": "/icons/tedx.svg",
+   "iconColor": "#1b1b1d",
+   "page": "#ffd9d3",
+   "links": [],
+   "facts": [
+    {
+     "label": "Made for",
+     "value": "TEDxAdoEkiti 2.0"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "ekopark",
+   "name": "EkoPark",
+   "type": "Mobile app",
+   "line": "Helps drivers find a parking space, and lets space owners earn from the ones they are not using.",
+   "about": "",
+   "icon": "/icons/eko.svg",
+   "iconColor": "#2f8fee",
+   "page": "#dcecff",
+   "links": [
+    {
+     "label": "See the code",
+     "url": "https://github.com/PreciousAnyi/eko-park"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Status",
+     "value": "In development"
+    },
+    {
+     "label": "Built with",
+     "value": "React Native, Expo, TypeScript"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "ip-locator",
+   "name": "IP Locator",
+   "type": "Web app",
+   "line": "Shows where an IP address is, right inside a Telex channel.",
+   "about": "It returns the country, city, region, coordinates and internet provider for any IP address sent to the channel.",
+   "icon": "/icons/ip.svg",
+   "iconColor": "#e9573f",
+   "page": "#ffe4de",
+   "links": [
+    {
+     "label": "See the code",
+     "url": "https://github.com/telexintegrations/ip-geolocator"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Telex integration"
+    },
+    {
+     "label": "Built with",
+     "value": "Express.js, REST"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "redcard",
+   "name": "RedCard",
+   "type": "Web app",
+   "line": "A fair, point-based way for schools to handle exam offences.",
+   "about": "A REST API with separate access for students, invigilators and administrators, and its own documentation.",
+   "icon": "/icons/red.svg",
+   "iconColor": "#ffffff",
+   "page": "#7d1c17",
+   "links": [
+    {
+     "label": "See the code",
+     "url": "https://github.com/PreciousAnyi/redcard-api"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Made at",
+     "value": "ALX Africa"
+    },
+    {
+     "label": "Type",
+     "value": "API"
+    },
+    {
+     "label": "Built with",
+     "value": "Python, JWT, Swagger"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "movieflix",
+   "name": "MovieFlix",
+   "type": "Mobile app",
+   "line": "A film app for your phone.",
+   "about": "",
+   "icon": "/icons/movie.svg",
+   "iconColor": "#24123f",
+   "page": "#ffd0de",
+   "links": [
+    {
+     "label": "See the code",
+     "url": "https://github.com/PreciousAnyi/movieflix_react_native"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Personal project"
+    },
+    {
+     "label": "Built with",
+     "value": "React Native, Expo"
+    }
+   ],
+   "slides": [],
+   "hidden": false
+  },
+  {
+   "id": "repeater",
+   "name": "Repeater",
+   "type": "Web app",
+   "line": "A small tool that repeats words.",
+   "about": "",
+   "icon": "/icons/word.svg",
+   "iconColor": "#1f8a70",
+   "page": "#d5f3ea",
+   "links": [
+    {
+     "label": "See the code",
+     "url": "https://github.com/PreciousAnyi/word_repeater"
+    }
+   ],
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Personal project"
+    },
+    {
+     "label": "Built with",
+     "value": "TypeScript"
+    }
+   ],
+   "slides": [],
+   "hidden": true
+  }
+ ],
+ "badges": [
+  {
+   "id": "futo",
+   "org": "FUTO",
+   "role": "Campus role to add",
+   "dates": "2016 to 2023",
+   "color": "#a87c2c",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Your role"
+    },
+    {
+     "label": "When",
+     "value": "2016 to 2023"
+    },
+    {
+     "label": "Where",
+     "value": "Owerri"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  },
+  {
+   "id": "alx",
+   "org": "ALX Africa",
+   "role": "Software Engineer Trainee",
+   "dates": "January 2023 to January 2025",
+   "color": "#4b6a84",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Trainee"
+    },
+    {
+     "label": "When",
+     "value": "2023 to 2025"
+    },
+    {
+     "label": "Where",
+     "value": "Lagos"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  },
+  {
+   "id": "brave",
+   "org": "Brave Redemptive",
+   "role": "Software Engineering Fellow",
+   "dates": "July 2024 to June 2025",
+   "color": "#35694f",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Fellow"
+    },
+    {
+     "label": "When",
+     "value": "2024 to 2025"
+    },
+    {
+     "label": "Where",
+     "value": "Ogbomosho"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  },
+  {
+   "id": "tedxadoekiti",
+   "org": "TEDxAdoEkiti 2.0",
+   "role": "Your role here",
+   "dates": "Date to add",
+   "color": "#c0402f",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Your role"
+    },
+    {
+     "label": "When",
+     "value": "Add date"
+    },
+    {
+     "label": "Where",
+     "value": "Ado Ekiti"
+    },
+    {
+     "label": "Team",
+     "value": "Add size"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  },
+  {
+   "id": "lateef",
+   "org": "Lateef programme",
+   "role": "Your role here",
+   "dates": "Date to add",
+   "color": "#3a5a92",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Your role"
+    },
+    {
+     "label": "When",
+     "value": "Add date"
+    },
+    {
+     "label": "Where",
+     "value": "Add place"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  },
+  {
+   "id": "pika",
+   "org": "Pika Insights",
+   "role": "Frontend Engineer",
+   "dates": "September 2025 to now",
+   "color": "#1b7373",
+   "facts": [
+    {
+     "label": "Role",
+     "value": "Frontend Engineer"
+    },
+    {
+     "label": "When",
+     "value": "2025 to now"
+    },
+    {
+     "label": "Where",
+     "value": "Nigeria"
+    }
+   ],
+   "photo": "/precious.webp",
+   "hidden": true,
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "How it started",
+     "text": "The first page of your story. Who asked you, what you said yes to, and what you were afraid of.",
+     "note": "“Are you sure about this?”",
+     "photos": []
+    },
+    {
+     "id": "c2",
+     "title": "Building the team",
+     "text": "How you found your people, and what each of them carried.\n\nThe middle of the story: the meetings, the setbacks, and the week everything nearly fell apart.",
+     "note": "Chairs, tickets, speakers, sound.",
+     "photos": []
+    },
+    {
+     "id": "c3",
+     "title": "The day itself",
+     "text": "What it felt like when the lights went up.",
+     "note": "",
+     "photos": []
+    }
+   ],
+   "learnt": [
+    {
+     "title": "People first",
+     "text": "Lead people, and the tasks follow."
+    },
+    {
+     "title": "Ask early",
+     "text": "Say what you need before it is urgent."
+    },
+    {
+     "title": "Finish well",
+     "text": "Thank everyone by name."
+    }
+   ],
+   "again": "If I did it again, I would start with the people and not the plan.",
+   "album": []
+  }
+ ],
+ "cv": {
+  "title": "Frontend Engineer (Web and Mobile)",
+  "place": "Nigeria",
+  "email": "preciousifeanyi.api@gmail.com",
+  "summary": "Frontend Engineer with over three years of experience building responsive web and mobile applications with React, Next.js, TypeScript, and React Native. Shipped Pika, a bookkeeping app for retailers, to both Google Play (10,000+ downloads) and the App Store. Experienced in REST and GraphQL API integration, including GraphQL on the frontend for microservices, state management with Zustand, native device features, and release management through TestFlight and Google Play Console. Interested in applying technology to sustainability problems.",
+  "jobs": [
+   {
+    "company": "Pika Insights",
+    "place": "Hybrid, Nigeria",
+    "role": "Frontend Engineer",
+    "kind": "",
+    "dates": "Sep 2025 - Present",
+    "points": [
+     "Build and ship Pika, a React Native bookkeeping app for retailers, live on [Google Play](https://play.google.com/store/apps/details?id=com.pikabookkeeper.app) (10,000+ downloads) and the [App Store](https://apps.apple.com/ng/app/pika-app/id6514329483).",
+     "Develop core features end to end, including bookkeeping records, inventory management, and business analytics, with responsive mobile UIs that follow iOS and Android platform conventions.",
+     "Integrate native device features, including camera functionality, into the React Native app.",
+     "Connect the app to a custom backend REST API, managing asynchronous data flows and application state with Zustand.",
+     "Prepare, sign, and submit release builds for distribution through TestFlight and Google Play Console.",
+     "Collaborate with a cross-functional team to ship complete mobile features independently and maintain app stability for real users on real devices.",
+     "Contributed to a dashboard web application, which gathers insights from data collected in the mobile app.",
+     "Collaborated with the team to implement survey management on an internal web application used for control."
+    ]
+   },
+   {
+    "company": "Brave Redemptive Fellowship",
+    "place": "Ogbomosho, Nigeria",
+    "role": "Software Engineering Fellow",
+    "kind": "Full-time",
+    "dates": "Jul 2024 - Jun 2025",
+    "points": [
+     "[PrepAI](https://prep-ai-nine.vercel.app/): Built the UI end to end in Next.js with group and dynamic routing for a platform that helps job seekers prepare for interviews by simulating real interview scenarios with AI. Implemented the database and authentication with Firebase and Firebase Auth, generated questions with the Gemini LLM, and added real-time voice communication with VAPI.",
+     "[Portfolio](https://portfolio-opal-two-22.vercel.app/): Developed a dynamic, responsive portfolio with Next.js, Three.js for 3D element rendering, Framer Motion for animations, and Tailwind CSS for styling."
+    ]
+   },
+   {
+    "company": "ALX Africa",
+    "place": "Lagos, Nigeria",
+    "role": "Software Engineer Trainee",
+    "kind": "",
+    "dates": "Jan 2023 - Jan 2025",
+    "points": [
+     "RedCard API: Developed a RESTful API with JWT role-based authentication for students, invigilators, and administrators. Designed a point-based system to track and manage exam offenses, built secure endpoints, and documented the API with Swagger UI to support integration."
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "label": "Frontend",
+    "value": "React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Framer Motion, Three.js"
+   },
+   {
+    "label": "Mobile",
+    "value": "React Native, iOS and Android development, native device features (camera), TestFlight, Google Play Console, App Store release"
+   },
+   {
+    "label": "State and Data Flow",
+    "value": "Zustand, GraphQL (frontend integration with microservices), REST API integration, asynchronous data handling"
+   },
+   {
+    "label": "Backend and Databases",
+    "value": "Node.js, Express.js, PostgreSQL, MongoDB, SQL, Firebase, Supabase"
+   },
+   {
+    "label": "Tooling",
+    "value": "Git, GitHub, Linux, Postman, Swagger UI"
+   },
+   {
+    "label": "Other Languages",
+    "value": "Python, C"
+   },
+   {
+    "label": "Practices",
+    "value": "Agile methodology, cross-functional team collaboration, RESTful API development"
+   }
+  ],
+  "education": [
+   {
+    "school": "Federal University of Technology, Owerri",
+    "detail": "B.Tech Information Technology",
+    "dates": "2016 - 2023"
+   }
+  ],
+  "projects": [
+   {
+    "name": "EkoPark",
+    "tech": "React Native (Expo), TypeScript",
+    "linkLabel": "GitHub",
+    "link": "https://github.com/PreciousAnyi/eko-park",
+    "text": "In development. A parking marketplace mobile app that helps drivers find available parking spaces and lets space owners earn from vacant space."
+   },
+   {
+    "name": "MyWillApp",
+    "tech": "Progressive web app",
+    "linkLabel": "Live site",
+    "link": "https://my-will-app-9uln.vercel.app/",
+    "text": "In development. Keeps a private record of where a user's savings and assets are held, such as digital wallets, savings platforms, and land, and helps chosen beneficiaries find them if the user is unable to share the details."
+   },
+   {
+    "name": "Telex Integration: IP Geolocator",
+    "tech": "Express.js, REST APIs",
+    "linkLabel": "GitHub",
+    "link": "https://github.com/telexintegrations/ip-geolocator",
+    "text": "Built a modifier integration for Telex, a monitoring platform for DevOps and software teams. It lets users retrieve country, city, region, latitude, longitude, and ISP details for any IP address sent to a channel."
+   }
+  ]
+ },
+ "trash": []
+}
