@@ -8,7 +8,7 @@ import { Screen } from '@/components/Screen'
 import { Tools } from '@/components/Tools'
 import { getContent } from '@/lib/store'
 
-export const metadata: Metadata = { title: 'The Engineer', description: 'Tap any app to see what it does and how I made it.' }
+export const metadata: Metadata = { title: 'The Engineer', description: 'Web and mobile apps built by Precious Ifeanyi with React, Next.js and React Native. See what each one does and how it was made.' }
 
 export default async function Engineer() {
   const { profile: p, apps } = await getContent()

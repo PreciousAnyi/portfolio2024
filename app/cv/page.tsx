@@ -4,7 +4,7 @@ import { Icon } from '@/components/Icons'
 import { Screen } from '@/components/Screen'
 import { getContent } from '@/lib/store'
 
-export const metadata: Metadata = { title: 'CV', description: 'Precious Ifeanyi Anuforo, frontend engineer.' }
+export const metadata: Metadata = { title: 'CV', description: 'The CV of Precious Ifeanyi Anuforo, frontend engineer: work experience, skills, education and projects. Read it here or download the PDF.' }
 export default async function Cv() {
   const { profile, cv } = await getContent()
   return (

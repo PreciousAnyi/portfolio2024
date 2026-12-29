@@ -4,7 +4,7 @@ import { BadgeRail } from '@/components/BadgeRail'
 import { Screen } from '@/components/Screen'
 import { getContent } from '@/lib/store'
 
-export const metadata: Metadata = { title: 'The Leader', description: 'My journey, one badge at a time.' }
+export const metadata: Metadata = { title: 'The Leader', description: 'The leadership journey of Precious Ifeanyi, one badge at a time. Each badge opens a scrapbook of the story behind it.' }
 export default async function Leader() {
   const { profile: p, badges } = await getContent()
   return (
