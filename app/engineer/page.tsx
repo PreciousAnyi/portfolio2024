@@ -19,7 +19,7 @@ export default async function Engineer() {
       <main className="home">
         <section className="hello">
           <div><h1>Hi, I’m<br />{p.name.split(' ')[0]}.</h1><p><b>{p.role}</b>{p.line}</p></div>
-          <Image src="/precious.webp" alt={`Portrait of ${p.name}`} width={1200} height={1313} sizes="(max-width:760px) 60vw, 420px" preload />
+          <Image src="/precious-hd.webp" alt={`Portrait of ${p.name}`} width={2340} height={2560} unoptimized preload />
         </section>
         <section className="apps">
           <h2>Apps I’ve built</h2><p>Tap any app to see what it does and how I made it.</p>

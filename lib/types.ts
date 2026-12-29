@@ -4,7 +4,7 @@ const text = (max: number) => z.string().trim().max(max)
 const id = z.string().regex(/^[a-z0-9-]{1,60}$/, 'Use small letters, numbers and dashes')
 const color = z.string().regex(/^#[0-9a-f]{6}$/i)
 // Only pictures that live on this site, never someone else's server
-const src = z.string().regex(/^\/(icons|shots|sample|media)\/[\w.-]+$|^\/(precious|face)\.webp$/)
+const src = z.string().regex(/^\/(icons|shots|sample|media)\/[\w.-]+$|^\/(precious|precious-hd|face)\.webp$/)
 const url = z.string().trim().max(500).refine((v) => /^https:\/\/\S+$/i.test(v), 'Links must start with https://')
 
 export const photo = z.object({ src, caption: text(90) })

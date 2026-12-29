@@ -6,6 +6,6 @@ import { getContent } from '@/lib/store'
 export default async function Page() {
   const { profile } = await getContent()
   // Tells search engines who this site belongs to
-  const person = { '@context': 'https://schema.org', '@type': 'Person', name: profile.fullName, alternateName: profile.name, jobTitle: profile.role, url: SITE, image: `${SITE}/precious.webp`, sameAs: [profile.github, profile.linkedin].filter(Boolean) }
+  const person = { '@context': 'https://schema.org', '@type': 'Person', name: profile.fullName, alternateName: profile.name, jobTitle: profile.role, url: SITE, image: `${SITE}/precious-hd.webp`, sameAs: [profile.github, profile.linkedin].filter(Boolean) }
   return <ViewTransition exit={{ unlock: 'unlock', default: 'fade' }} enter="fade" default="none"><div><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, '\\u003c') }} /><Lock name={profile.name} roles={`${profile.role} and leader`} /></div></ViewTransition>
 }

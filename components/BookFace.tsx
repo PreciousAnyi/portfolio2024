@@ -34,7 +34,7 @@ function Inside({ f, b }: { f: Face; b: Badge }) {
     case 'learnt': return <div className="pg pg-learnt"><p className="over">{f.from ? 'The last chapter, continued' : 'The last chapter'}</p><h2>What I learnt</h2>
       <ol>{f.items.map((l, i) => <li key={i}><b>{f.from + i + 1}</b><div><h3>{l.title}</h3><p>{l.text}</p></div></li>)}</ol></div>
     case 'thanks': return <div className="pg pg-thanks"><div className="loose"><Note r={-3}>{b.again}</Note><Tape s="clear" /></div>
-      <div className="cutout"><i /><Image src="/precious.webp" alt="Portrait of Precious" width={1200} height={1313} sizes="420px" loading="eager" draggable={false} /></div></div>
+      <div className="cutout"><i /><Image src="/precious-hd.webp" alt="Portrait of Precious" width={2340} height={2560} unoptimized loading="eager" draggable={false} /></div></div>
     case 'album': return <div className={`pg pg-album v${f.v % 3} n${f.photos.length}`}>{f.photos.map((p, i) => <Print key={p.src + i} p={p} r={[-1.6, 2, 1.2, -2.2][(i + f.v) % 4]} tape={i === 0 ? '' : undefined} />)}{f.v % 3 === 1 && <Clip />}</div>
     case 'end': return <div className="pg pg-end"><p>Thank you for reading.</p></div>
     default: return null
