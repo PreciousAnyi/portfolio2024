@@ -23,7 +23,7 @@
    "about": "I build Pika in React Native: sales records, stock, business analytics, camera features and the releases to TestFlight and Google Play.",
    "icon": "/icons/pika.webp",
    "iconColor": "#ffffff",
-   "page": "#0c3236",
+   "page": "#0c3f44",
    "links": [
     {
      "label": "App Store",
@@ -75,7 +75,8 @@
      "poster": "/shots/pika-7.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#d8f4ec"
   },
   {
    "id": "areagists",
@@ -85,7 +86,7 @@
    "about": "It runs in the browser and installs like an app, so nobody has to visit a store to join their area.",
    "icon": "/icons/area.svg",
    "iconColor": "#161d33",
-   "page": "#f6b52e",
+   "page": "#161d33",
    "links": [
     {
      "label": "Open AreaGists",
@@ -124,7 +125,8 @@
      "poster": "/shots/area-share.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffc13d"
   },
   {
    "id": "prepai",
@@ -134,7 +136,7 @@
    "about": "I built the interface end to end in Next.js, with Firebase for accounts and data, Gemini to write the questions and VAPI for the live voice.",
    "icon": "/icons/prep.svg",
    "iconColor": "#7a63e8",
-   "page": "#e9e3ff",
+   "page": "#5a45c9",
    "links": [
     {
      "label": "Open PrepAI",
@@ -161,7 +163,8 @@
      "phone": "/shots/prep-1p.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#f0ecff"
   },
   {
    "id": "genius-track",
@@ -171,7 +174,7 @@
    "about": "Daily quests, 222 drills, streaks and XP. It starts whenever you do and bends to your pace.",
    "icon": "/icons/genius.svg",
    "iconColor": "#0f3a38",
-   "page": "#c3f0df",
+   "page": "#0f3a38",
    "links": [
     {
      "label": "Open Genius Track",
@@ -198,7 +201,8 @@
      "phone": "/shots/genius-1p.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#a9f0d8"
   },
   {
    "id": "foodies",
@@ -208,7 +212,7 @@
    "about": "",
    "icon": "/icons/food.svg",
    "iconColor": "#ffa62b",
-   "page": "#3b1d08",
+   "page": "#ffa62b",
    "links": [
     {
      "label": "Open Foodies",
@@ -247,7 +251,8 @@
      "phone": "/shots/food-3p.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#3f1c03"
   },
   {
    "id": "mywill",
@@ -257,7 +262,7 @@
    "about": "It covers digital wallets, savings platforms and land. It is still in development, and it does not replace a legal will.",
    "icon": "/icons/will.svg",
    "iconColor": "#f4efe2",
-   "page": "#4a0f1c",
+   "page": "#f4e9d8",
    "links": [
     {
      "label": "See it so far",
@@ -283,7 +288,8 @@
      "wide": "/shots/will-1.webp"
     }
    ],
-   "hidden": false
+   "hidden": false,
+   "text": "#6b1426"
   },
   {
    "id": "cohut",
@@ -293,7 +299,7 @@
    "about": "I designed and built the email templates for learners and creators, and the settings page creators use.",
    "icon": "/icons/cohut.svg",
    "iconColor": "#f0573f",
-   "page": "#ffe3dc",
+   "page": "#c23520",
    "links": [],
    "facts": [
     {
@@ -310,7 +316,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffffff"
   },
   {
    "id": "team-board",
@@ -320,7 +327,7 @@
    "about": "",
    "icon": "/icons/tedx.svg",
    "iconColor": "#1b1b1d",
-   "page": "#ffd9d3",
+   "page": "#1b1b1d",
    "links": [],
    "facts": [
     {
@@ -329,7 +336,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ff7d72"
   },
   {
    "id": "ekopark",
@@ -339,7 +347,7 @@
    "about": "",
    "icon": "/icons/eko.svg",
    "iconColor": "#2f8fee",
-   "page": "#dcecff",
+   "page": "#0f5fbf",
    "links": [
     {
      "label": "See the code",
@@ -357,7 +365,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffffff"
   },
   {
    "id": "ip-locator",
@@ -367,7 +376,7 @@
    "about": "It returns the country, city, region, coordinates and internet provider for any IP address sent to the channel.",
    "icon": "/icons/ip.svg",
    "iconColor": "#e9573f",
-   "page": "#ffe4de",
+   "page": "#a93420",
    "links": [
     {
      "label": "See the code",
@@ -385,7 +394,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffe9e2"
   },
   {
    "id": "redcard",
@@ -395,7 +405,7 @@
    "about": "A REST API with separate access for students, invigilators and administrators, and its own documentation.",
    "icon": "/icons/red.svg",
    "iconColor": "#ffffff",
-   "page": "#7d1c17",
+   "page": "#b3211b",
    "links": [
     {
      "label": "See the code",
@@ -417,7 +427,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffeae6"
   },
   {
    "id": "movieflix",
@@ -427,7 +438,7 @@
    "about": "",
    "icon": "/icons/movie.svg",
    "iconColor": "#24123f",
-   "page": "#ffd0de",
+   "page": "#24123f",
    "links": [
     {
      "label": "See the code",
@@ -445,7 +456,8 @@
     }
    ],
    "slides": [],
-   "hidden": false
+   "hidden": false,
+   "text": "#ffa3bf"
   },
   {
    "id": "repeater",
@@ -455,7 +467,7 @@
    "about": "",
    "icon": "/icons/word.svg",
    "iconColor": "#1f8a70",
-   "page": "#d5f3ea",
+   "page": "#14654f",
    "links": [
     {
      "label": "See the code",
@@ -473,7 +485,8 @@
     }
    ],
    "slides": [],
-   "hidden": true
+   "hidden": true,
+   "text": "#d5f3ea"
   }
  ],
  "badges": [

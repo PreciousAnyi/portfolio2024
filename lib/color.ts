@@ -9,11 +9,10 @@ export const contrast = (a: string, b: string) => { const [x, y] = [lum(a), lum(
 export const mix = (a: string, b: string, t: number) => { const x = rgb(a), y = rgb(b); return hex(x.map((v, i) => v + (y[i] - v) * t) as RGB) }
 export const inkOn = (bg: string) => (contrast(bg, '#ffffff') >= 4.5 ? '#ffffff' : '#15233f')
 
-const far = (a: string, b: string) => Math.hypot(...rgb(a).map((v, i) => v - rgb(b)[i])) > 90 && contrast(a, b) >= 1.55
-/** An icon must never melt into its own page. If the two colours are close, the page moves away from it. */
-export function pageColor(page: string, icon: string) {
-  if (far(page, icon)) return page
-  const light = mix(icon, '#ffffff', 0.84)
-  if (far(light, icon)) return light
-  return mix(icon, '#15233f', 0.82)
+/** The one colour used for the title, text and buttons on an app page. It falls back to a shade of the page when the chosen one is hard to read. */
+export function textOn(page: string, text?: string) {
+  if (text && contrast(page, text) >= 4.5) return text
+  if (contrast(page, '#ffffff') >= 4.5) return '#ffffff'
+  const dark = mix(page, '#000000', 0.78)
+  return contrast(page, dark) >= 4.5 ? dark : '#000000'
 }

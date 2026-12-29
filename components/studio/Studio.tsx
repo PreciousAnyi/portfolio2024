@@ -2,7 +2,7 @@
 import dynamic from 'next/dynamic'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { logout, save } from '@/app/studio/actions'
-import { inkOn, pageColor } from '@/lib/color'
+import { textOn } from '@/lib/color'
 import type { App, Badge, Content } from '@/lib/types'
 import { AppIcon } from '../AppIcon'
 import { BadgeCard } from '../BadgeCard'
@@ -42,7 +42,7 @@ export function Studio({ start }: { start: Content }) {
 
   const addApp = () => {
     const id = slug('New app', [...c.apps.map((a) => a.id), ...c.trash.map((t) => t.item.id)])
-    edit((d) => d.apps.unshift({ id, name: 'New app', type: 'Web app', line: '', about: '', iconColor: '#1f6fe5', page: '#dbe9fb', links: [], facts: [{ label: 'Built', value: '' }, { label: 'My role', value: '' }, { label: 'Built with', value: '' }], slides: [], hidden: true })); show('apps', id)
+    edit((d) => d.apps.unshift({ id, name: 'New app', type: 'Web app', line: '', about: '', iconColor: '#1f6fe5', page: '#1f6fe5', text: '#ffffff', links: [], facts: [{ label: 'Built', value: '' }, { label: 'My role', value: '' }, { label: 'Built with', value: '' }], slides: [], hidden: true })); show('apps', id)
   }
   const addBadge = () => {
     const id = slug('New badge', [...c.badges.map((a) => a.id), ...c.trash.map((t) => t.item.id)])
@@ -86,10 +86,10 @@ const Bar = ({ back, name, hidden, setHidden, extra }: { back: () => void; name:
 
 function AppForm({ a, all, edit, back, rename, remove }: { a: App; all: Content; edit: Edit; back: () => void; rename: (id: string) => void; remove: () => void }) {
   const up = (fn: (x: App, d: Content) => void) => edit((d) => { const x = d.apps.find((y) => y.id === a.id); if (x) fn(x, d) })
-  const mobile = a.type === 'Mobile app', shown = pageColor(a.page, a.iconColor)
+  const mobile = a.type === 'Mobile app', shown = a.page
   return <>
     <Bar back={back} name="Apps" hidden={a.hidden} setHidden={(v) => up((x) => { x.hidden = v })} />
-    <div className="st-preview" style={{ background: shown, color: inkOn(shown) }}><AppIcon src={a.icon} name={a.name} color={a.iconColor} /><div><b>{a.name || 'App name'}</b><p>{a.line || 'One line about the app'}</p></div></div>
+    <div className="st-preview" style={{ background: shown, color: textOn(shown, a.text) }}><AppIcon src={a.icon} name={a.name} color={a.iconColor} /><div><b>{a.name || 'App name'}</b><p>{a.line || 'One line about the app'}</p></div></div>
     <Group title="The app"><Text label="Name" value={a.name} max={40} set={(v) => {
         // A new app takes its web address from its name while it is still hidden
         const fresh = a.hidden && a.id === slug(a.name, all.apps.filter((y) => y !== a).map((y) => y.id)), id = fresh ? slug(v, all.apps.filter((y) => y !== a).map((y) => y.id)) : a.id
@@ -98,7 +98,7 @@ function AppForm({ a, all, edit, back, rename, remove }: { a: App; all: Content;
       <div className="f"><span>Type</span><div className="choice">{(['Mobile app', 'Web app', 'PWA'] as const).map((t) => <button type="button" key={t} aria-pressed={a.type === t} onClick={() => up((x) => { x.type = t })}>{t}</button>)}</div></div>
       <Text label="One line about it" value={a.line} max={240} set={(v) => up((x) => { x.line = v })} /><Text label="More details" value={a.about} max={2000} area={4} set={(v) => up((x) => { x.about = v })} />
       <label className="f"><span>Web address</span><input value={a.id} maxLength={60} onChange={(e) => { const id = e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, '-'); if (id && !all.apps.some((y) => y.id === id && y !== a)) { up((x, d) => { if (d.profile.stat.app === x.id) d.profile.stat.app = id; x.id = id }); rename(id) } }} /><small>preciousifeanyi.com/engineer/{a.id}</small></label></Group>
-    <Group title="Icon and colours" note="If the page colour is too close to the icon, the site adjusts it so the icon stands out."><div className="looks"><Pick label="Icon" shape="square" value={a.icon} max={320} set={(v) => up((x) => { x.icon = v })} clear={() => up((x) => { delete x.icon })} /><Color label="Icon colour" value={a.iconColor} set={(v) => up((x) => { x.iconColor = v })} /><Color label="Page colour" value={a.page} set={(v) => up((x) => { x.page = v })} /></div></Group>
+    <Group title="Icon and colours" note="Pick the page colour from the app’s own icon. The text colour is used for the name, words and buttons. If it is hard to read on the page, the site picks a readable one."><div className="looks"><Pick label="Icon" shape="square" value={a.icon} max={320} set={(v) => up((x) => { x.icon = v })} clear={() => up((x) => { delete x.icon })} /><Color label="Icon colour" value={a.iconColor} set={(v) => up((x) => { x.iconColor = v })} /><Color label="Page colour" value={a.page} set={(v) => up((x) => { x.page = v })} /><Color label="Text colour" value={a.text || textOn(a.page)} set={(v) => up((x) => { x.text = v })} /></div></Group>
     <Group title="Pictures" note={mobile ? 'Upright pictures, like the ones in an app store. Add as many as you like.' : 'Each slide can show the laptop view, the phone view, or both.'}>
       {a.slides.map((s, i) => <div className="slide-row" key={i}>{mobile || s.poster ? <Pick label="Picture" shape="tall" value={s.poster} set={(v) => up((x) => { x.slides[i].poster = v })} /> : <><Pick label="Laptop" shape="wide" value={s.wide} set={(v) => up((x) => { x.slides[i].wide = v })} clear={() => up((x) => { delete x.slides[i].wide })} /><Pick label="Phone" shape="tall" value={s.phone} max={1400} set={(v) => up((x) => { x.slides[i].phone = v })} clear={() => up((x) => { delete x.slides[i].phone })} /></>}<Tools i={i} n={a.slides.length} name={`slide ${i + 1}`} up={(d) => up((x) => move(x.slides, i, d))} remove={() => up((x) => { x.slides.splice(i, 1) })} /></div>)}
       {a.slides.length < 24 && (mobile ? <PickMany label="Add pictures" add={(src) => up((x) => { if (x.slides.length < 24) x.slides.push({ poster: src }) })} /> : <button type="button" className="add" onClick={() => up((x) => { x.slides.push({}) })}><Icon name="plus" size={18} />Add a slide</button>)}</Group>

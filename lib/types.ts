@@ -13,7 +13,7 @@ const pair = z.object({ label: text(40), value: text(120) })
 
 export const app = z.object({
   id, name: text(40).min(1), type: z.enum(['Mobile app', 'Web app', 'PWA']), line: text(240), about: text(2000),
-  icon: src.optional(), iconColor: color, page: color,
+  icon: src.optional(), iconColor: color, page: color, text: color.optional(),
   links: z.array(z.object({ label: text(30).min(1), url })).max(6),
   facts: z.array(pair).max(8), slides: z.array(slide).max(24), hidden: z.boolean(),
 })
