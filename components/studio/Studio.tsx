@@ -46,7 +46,7 @@ export function Studio({ start }: { start: Content }) {
   }
   const addBadge = () => {
     const id = slug('New badge', [...c.badges.map((a) => a.id), ...c.trash.map((t) => t.item.id)])
-    edit((d) => d.badges.push({ id, org: 'New badge', role: '', dates: '', color: '#2f6b4f', facts: [{ label: 'Role', value: '' }, { label: 'When', value: '' }, { label: 'Where', value: '' }], photo: '/precious-hd.webp', chapters: [{ id: uid(), title: 'How it started', text: '', note: '', photos: [] }], learnt: [], again: '', album: [], hidden: true })); show('badges', id)
+    edit((d) => d.badges.push({ id, org: 'New badge', role: '', dates: '', color: '#2f6b4f', facts: [{ label: 'Role', value: '' }, { label: 'When', value: '' }, { label: 'Where', value: '' }], photo: '/precious-hd2.webp', chapters: [{ id: uid(), title: 'How it started', text: '', note: '', photos: [] }], learnt: [], again: '', album: [], hidden: true })); show('badges', id)
   }
   const remove = (kind: 'app' | 'badge', id: string) => {
     edit((d) => { const list = (kind === 'app' ? d.apps : d.badges) as { id: string }[]; const i = list.findIndex((x) => x.id === id); if (i < 0) return; const [item] = list.splice(i, 1); d.trash = [{ at: Date.now(), kind, item: item as App }, ...d.trash].slice(0, 100) })

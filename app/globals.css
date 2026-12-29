@@ -35,6 +35,8 @@ a,button,input,textarea,[tabindex]{-webkit-tap-highlight-color:transparent;touch
 /* The head always reaches the lower part of the clock, whatever the phone's height. The top 21.5% of the picture is empty. */
 .lock-me{position:absolute;left:50%;bottom:0;transform:translateX(-49%);height:calc((88.5dvh - env(safe-area-inset-top) - .6*min(37vw,42dvh))/.785);width:auto;max-width:none;pointer-events:none}
 .lock-name{display:none}
+/* Tablets held upright: clock a little lower, portrait a little smaller, so it stays sharp */
+@media(min-width:600px) and (min-aspect-ratio:11/20) and (max-aspect-ratio:1/1){.lock .lock-name{display:none}.lock .lock-date{top:14dvh}.lock .lock-time{top:17.5dvh;font-size:min(33vw,24dvh)}.lock .lock-me{height:calc((82.5dvh - .6*min(33vw,24dvh))/.785)}}
 .lock-foot{position:absolute;left:0;right:0;bottom:calc(var(--bottom) + 14px);display:flex;flex-direction:column;align-items:center;gap:6px}
 .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;width:290px;padding:6px;border-radius:99px;background:#f1efeacc;backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 6px 22px #15233f1f}
 .seg i{position:absolute;top:6px;bottom:6px;left:6px;width:calc(50% - 6px);border-radius:99px;background:#fff;box-shadow:0 2px 8px #15233f26;transition:transform .5s var(--ease)}
