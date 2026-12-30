@@ -33,6 +33,6 @@ export async function save(draft: unknown): Promise<{ ok: true; version: number 
     next.trash = next.trash.filter((t) => Date.now() - t.at < 30 * 864e5)
     await writeAll(next)
   } catch (e) { console.error('Studio save failed:', (e as Error).message); return { ok: false, error: 'It could not be saved. Check that storage is connected, then try again.' } }
-  revalidatePath('/', 'layout'); revalidatePath('/cv.pdf'); revalidatePath('/sitemap.xml')
+  revalidatePath('/', 'layout'); revalidatePath('/cv.pdf')
   return { ok: true, version: next.version }
 }
