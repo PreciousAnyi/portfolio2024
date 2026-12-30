@@ -15,7 +15,7 @@ function Row({ slides, name }: { slides: Slide[]; name: string }) {
         <button type="button" key={i} className="poster" onClick={tap(s.poster)} aria-label={`Open picture ${i + 1} of ${name}`}>
           <Image src={s.poster} alt="" width={600} height={1300} sizes="(max-width:900px) 60vw, 300px" loading={i < 3 ? 'eager' : 'lazy'} draggable={false} /></button>
       ) : (
-        <div className={`devices ${s.wide && s.phone ? 'both' : ''}`} key={i}>
+        <div className={`devices ${s.wide ? (s.phone ? 'both' : '') : 'solo'}`} key={i}>
           {s.wide && <button type="button" className="laptop" onClick={tap(s.wide)} aria-label={`${name} on a laptop, picture ${i + 1}`}><span><Image src={s.wide} alt="" width={1600} height={1000} sizes="(max-width:900px) 86vw, 700px" loading={i ? 'lazy' : 'eager'} draggable={false} /></span></button>}
           {s.phone && <button type="button" className="phone" onClick={tap(s.phone)} aria-label={`${name} on a phone, picture ${i + 1}`}><Image src={s.phone} alt="" width={780} height={1600} sizes="230px" loading={i < 3 ? 'eager' : 'lazy'} draggable={false} /></button>}
         </div>
