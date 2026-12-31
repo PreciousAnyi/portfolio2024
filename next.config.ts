@@ -4,6 +4,8 @@ const config: NextConfig = {
   devIndicators: false,
   poweredByHeader: false,
   images: { formats: ['image/avif', 'image/webp'], minimumCacheTTL: 2678400, localPatterns: [{ pathname: '/**', search: '' }] },
+  // The share cards read these icons from disk
+  outputFileTracingIncludes: { '/engineer/*/card.png': ['./public/icons/*'] },
   outputFileTracingExcludes: { '*': ['.data/**'] },
   async headers() {
     return [

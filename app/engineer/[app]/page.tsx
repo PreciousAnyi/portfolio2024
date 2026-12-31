@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -14,7 +15,16 @@ export async function generateStaticParams() { return (await getContent()).apps.
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { app } = await params
   const a = (await getContent()).apps.find((x) => x.id === app)
-  return a ? { title: a.name, description: a.line } : {}
+  if (!a) return {}
+  // Chat apps remember a picture by its address, so a changed icon, name or colour needs a new one
+  const v = createHash('sha256').update(JSON.stringify([a.name, a.line, a.icon, a.iconColor, a.page, a.text])).digest('hex').slice(0, 10)
+  const images = [{ url: `/engineer/${a.id}/card.png?v=${v}`, width: 1200, height: 630, alt: `${a.name}. ${a.line}` }]
+  return {
+    title: a.name, description: a.line,
+    // Shared links show the app itself, not the name of this site
+    openGraph: { type: 'website', url: './', siteName: a.name, title: a.name, description: a.line, images },
+    twitter: { card: 'summary_large_image', title: a.name, description: a.line, images },
+  }
 }
 
 export default async function AppPage({ params }: Props) {
